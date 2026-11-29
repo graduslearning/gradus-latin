@@ -1,8 +1,416 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gradus Latin: Vocab Master</title><link rel="stylesheet" href="style.css"></head><body><main>
-<header><img src="icon.png" alt=""><div><b>Gradus Latin</b><span>Vocab Master</span></div></header>
-<h1>Learn the Latin words your exam needs</h1>
-<p>Gradus Latin takes every word on your course list from bronze to silver to gold: first recognising it, then typing its meaning, then typing the Latin. Daily review brings words back just before you'd forget them.</p>
-<p>Word lists for Beginners, Entry Level, Common Entrance, GCSE, A Level, the Leaving Certificate, AP Latin and US high school courses.</p>
-<nav><a href="support.html">Help and support</a> · <a href="privacy.html">Privacy policy</a></nav>
-</main></body></html>
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gradus Latin: Vocab Master – every word your Latin exam needs</title>
+<meta name="description" content="Learn the exact vocabulary for Common Entrance, GCSE, A Level, the Leaving Certificate and AP Latin. Every word climbs from bronze to gold, with daily review and an exam plan. Free to start, one payment, no subscription.">
+<meta name="apple-itunes-app" content="app-id=6837931846">
+<meta property="og:title" content="Gradus Latin: Vocab Master">
+<meta property="og:description" content="Every word your Latin exam needs. Learnt properly.">
+<meta property="og:url" content="https://graduslatin.com/">
+<meta property="og:image" content="https://graduslatin.com/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="https://graduslatin.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1C3557;--ink:#14213D;--gold:#B08D3C;--gold-text:#8A6D2B;--gold-light:#D9B95F;--stone:#F3F2EE;--stone-dark:#E9E6DD;--line:#E2DED3;--muted:#3C4658;--muted2:#4D586B;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--stone);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--navy)}a:hover{color:var(--ink)}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:80px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text)}
+h1,h2{font-family:var(--serif);font-weight:600;margin:0}
+h2{font-size:clamp(34px,4.5vw,48px);line-height:1.08}
+h3{margin:0;font-size:18px;font-weight:600}
+p{margin:0}
+.lead{font-size:17px;line-height:1.65;color:var(--muted)}
+.center{text-align:center}
+.tick{display:flex;gap:10px;align-items:center}
+.tick svg{flex:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(243,242,238,.96);border-bottom:1px solid #DEDBD2}
+.top .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:38px;height:38px;border-radius:9px}
+.brand span{font-family:var(--serif);font-size:26px;font-weight:700}
+.brand em{font-style:normal;color:var(--gold-text)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;font-size:15px;font-weight:500}
+.nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;border-radius:12px;font-weight:600;padding:13px 20px;min-height:44px}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--ink);color:#fff}
+.store{display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;min-height:52px}
+.store:hover{color:#fff;background:#0d1628}
+.store small{display:block;font-size:11px;color:#C9D2E0;line-height:1.1}
+.store b{display:block;font-size:18px;line-height:1.15}
+.store.light{background:#fff;color:var(--ink)}.store.light small{color:var(--muted2)}.store.light:hover{background:#F3F2EE;color:var(--ink)}
+.soon{display:inline-flex;align-items:center;border:1px solid #C9C4B6;color:var(--muted);padding:12px 22px;border-radius:12px;font-weight:500;min-height:52px}
+@media (max-width:720px){.nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:72px;padding-bottom:88px}
+.hero-text{flex:1 1 480px;min-width:0}
+.hero h1{margin-top:18px;font-size:clamp(46px,7vw,74px);line-height:1.0}
+.hero .intro{margin-top:24px;font-size:19px;line-height:1.6;color:var(--muted);max-width:560px}
+.cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.trust{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:var(--muted)}
+.hero-art{flex:1 1 320px;min-width:0;display:flex;justify-content:center}
+.phone{width:320px;max-width:100%;background:var(--ink);border-radius:48px;padding:14px}
+.screen{background:var(--stone);border-radius:36px;padding:28px 22px 30px;display:flex;flex-direction:column;gap:18px}
+.bar{height:8px;border-radius:999px;background:#DEDBD2}.bar i{display:block;width:60%;height:8px;border-radius:999px;background:var(--navy)}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 20px;text-align:center}
+.qcard .word{margin-top:14px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1.1}
+.answer{background:#fff;border:2px solid var(--navy);border-radius:14px;padding:14px 16px;font-size:17px}
+.check{background:var(--navy);color:#fff;text-align:center;border-radius:14px;padding:14px;font-weight:600}
+.dots{display:flex;justify-content:center;gap:10px}
+.dot{width:26px;height:26px;border-radius:50%;border:3px solid}
+.bronze{background:#C28B5E;border-color:#8E5B36}.silver{background:#D3D3D3;border-color:#9C9C9C}.goldm{background:#D9B95F;border-color:#B08D3C}.plat{background:#CFD6E0;border-color:#8E9BAD}
+.dot.empty{background:transparent;border-style:dashed}
+
+/* why */
+.dark{background:var(--ink);color:#fff}
+.dark .eyebrow{color:var(--gold-light)}
+.why{padding-top:88px;padding-bottom:88px}
+.why h2{margin-top:14px;max-width:820px}
+.grid3{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.pain{background:var(--navy);border-radius:20px;padding:30px}
+.pain .label{font-size:14px;font-weight:600;color:var(--gold-light)}
+.pain h3{margin-top:10px;font-size:20px}
+.pain p{margin-top:10px;font-size:15px;line-height:1.6;color:#DCE3EE}
+.table-box{margin-top:56px;background:var(--stone);color:var(--ink);border-radius:24px;padding:8px;overflow-x:auto}
+table{width:100%;min-width:620px;border-collapse:collapse;font-size:16px}
+th{padding:18px 22px;font-weight:600;color:var(--muted2)}
+th:first-child,td:first-child{text-align:left}
+td{padding:15px 22px;text-align:center}
+tbody tr{border-top:1px solid #DEDBD2}
+td:nth-child(2){color:var(--muted2)}
+th.us{background:var(--navy);color:#fff;font-weight:700;border-radius:16px 16px 0 0;width:22%}
+th.them{width:22%}
+td.us{background:#E6EAF1;font-weight:600}
+tbody tr:last-child td.us{border-radius:0 0 16px 16px}
+
+/* how */
+.how{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:96px;padding-bottom:96px}
+.how>div{flex:1 1 420px;min-width:0}
+.how h2{margin-top:14px}
+.how .lead{margin-top:18px}
+.ladder{display:flex;flex-direction:column;gap:14px}
+.rung{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.rung .dot{flex:none;width:40px;height:40px;border-width:4px}
+.rung b{display:block}.rung span{font-size:14px;color:var(--muted2)}
+.r2{margin-left:40px}.r3{margin-left:80px}.r4{margin-left:120px}
+@media (max-width:560px){.r2{margin-left:14px}.r3{margin-left:28px}.r4{margin-left:42px}}
+
+/* features */
+.white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.features{padding-top:88px;padding-bottom:88px}
+.grid4{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.feat{background:var(--stone);border-radius:20px;padding:28px}
+.feat h3{margin-top:14px}
+.feat p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted)}
+
+/* courses */
+.courses{display:flex;flex-wrap:wrap;gap:48px;padding-top:96px;padding-bottom:96px}
+.courses>div:first-child{flex:1 1 360px;min-width:0}
+.courses h2{margin-top:14px}.courses .lead{margin-top:18px}
+.course-grid{flex:1 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.course{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.course b{display:block}.course span{display:block;margin-top:4px;font-size:14px;color:var(--muted2)}
+
+/* teachers */
+.sand{background:var(--stone-dark)}
+.teachers{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:88px;padding-bottom:88px}
+.teachers>div:first-child{flex:1 1 480px;min-width:0}
+.teachers h2{margin-top:14px}.teachers .lead{margin-top:18px}
+.entry{flex:1 1 340px;min-width:0;background:var(--stone);border-radius:24px;padding:34px}
+.entry .hw{font-family:var(--serif);font-size:30px;font-style:italic;line-height:1.3}
+.entry .def{margin-top:6px;font-size:16px;color:var(--muted)}
+.entry hr{margin:18px 0;border:0;height:1px;background:#D3CEC1}
+.entry p{font-size:15px;line-height:1.6;color:var(--muted)}
+
+/* parents */
+.parents{padding-top:96px;padding-bottom:96px}
+.parents h2{margin-top:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted)}
+
+/* pricing */
+.navy{background:var(--navy);color:#fff}
+.pricing{padding-top:88px;padding-bottom:88px}
+.plans{margin:44px auto 0;max-width:900px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.plan{border-radius:24px;padding:34px}
+.plan.free{background:var(--ink)}
+.plan.full{background:var(--stone);color:var(--ink);border:3px solid var(--gold)}
+.plan .name{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C9D2E0}
+.plan.full .name{color:var(--gold-text)}
+.price{margin-top:10px;display:flex;align-items:baseline;gap:10px}
+.price b{font-family:var(--serif);font-size:48px;font-weight:700;line-height:1.1}
+.price span{font-size:15px;color:var(--muted2)}
+.plan ul{margin:18px 0 0;padding-left:20px;font-size:15px;line-height:1.9;color:#DCE3EE}
+.plan.full ul{color:var(--muted)}
+.pricing .cta{justify-content:center;margin-top:40px}
+.pricing .soon{border-color:#5B7397;color:#DCE3EE}
+.note{margin-top:18px;font-size:13px;color:#C9D2E0}
+
+/* schools */
+.schools{display:flex;flex-wrap:wrap;gap:48px;padding-top:96px;padding-bottom:96px}
+.schools>div{flex:1 1 400px;min-width:0}
+.schools h2{margin-top:14px}.schools .lead{margin-top:20px}
+.ticks{margin-top:26px;display:flex;flex-direction:column;gap:12px;font-size:15px;color:var(--muted)}
+.contact{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px}
+.contact h3{font-size:22px;font-family:var(--serif);font-weight:600}
+.contact ul{margin:14px 0 0;padding-left:20px;font-size:15px;line-height:1.9;color:var(--muted)}
+.contact .btn{margin-top:24px}
+.contact .addr{margin-top:14px;font-size:14px;color:var(--muted2)}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;padding:88px 24px}
+.faq h2{text-align:center}
+.faq-list{margin-top:36px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-size:18px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:24px;line-height:1;color:var(--gold-text)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;font-size:15px;line-height:1.6;color:var(--muted)}
+
+/* footer */
+footer{background:var(--ink);color:#C9D2E0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 28px;justify-content:space-between;align-items:center;padding-top:44px;padding-bottom:44px;font-size:14px}
+footer .fbrand{font-family:var(--serif);font-size:22px;font-weight:700;color:#fff}
+footer .fbrand em{font-style:normal;color:var(--gold-light)}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:#C9D2E0;text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#top"><img src="icon.png" alt=""><span>Gradus <em>Latin</em></span></a>
+<nav class="nav" aria-label="Main">
+<a href="#why">Why Gradus</a>
+<a href="#how">How it works</a>
+<a href="#courses">Courses</a>
+<a href="#parents">Parents</a>
+<a href="#schools">Schools</a>
+<a class="btn btn-navy" href="#get">Get the app</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<div class="hero-text">
+<div class="eyebrow">Common Entrance · GCSE · A Level · AP Latin</div>
+<h1>Every word your Latin exam needs. Learnt properly.</h1>
+<p class="intro">Gradus Latin takes your course's exact vocabulary list and walks every word up four steps, from recognising it to typing it from memory, with bronze, silver, gold and platinum medals along the way.</p>
+<div class="cta">
+<a class="store" href="https://apps.apple.com/app/id6837931846">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"></path></svg>
+<span><small>Download on the</small><b>App Store</b></span></a>
+<span class="soon">Google Play: coming soon</span>
+</div>
+<div class="trust">
+<span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Free to start</span>
+<span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>One payment, no subscription</span>
+<span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>No account, no data collected</span>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="phone"><div class="screen">
+<div style="display:flex;justify-content:space-between;font-size:13px;color:#4D586B"><span>Set 4 · Silver</span><b style="color:#14213D">12 / 20</b></div>
+<div class="bar"><i></i></div>
+<div class="qcard"><div class="eyebrow" style="font-size:12px;letter-spacing:.12em">Type the English</div><div class="word">dominus</div><div style="font-size:14px;color:#4D586B">domini, m.</div></div>
+<div class="answer">master, lord<span style="color:#8A6D2B">|</span></div>
+<div class="check">Check</div>
+<div class="dots"><span class="dot bronze"></span><span class="dot silver"></span><span class="dot goldm empty"></span><span class="dot plat empty"></span></div>
+</div></div>
+</div>
+</section>
+
+<section id="why" class="dark">
+<div class="wrap why">
+<div class="eyebrow">Why Gradus is different</div>
+<h2>Flashcards tell you that you know a word. Gradus makes you prove it.</h2>
+<div class="grid3">
+<div class="pain"><div class="label">The usual way</div><h3>"I think I knew that one"</h3><p>Flip-and-tick apps let students mark themselves. Gradus checks every answer, and the top medals need the word typed, so they can't be guessed.</p></div>
+<div class="pain"><div class="label">The usual way</div><h3>A generic list of "useful words"</h3><p>Gradus uses the vocabulary list for the student's own course, in teaching order, 20 words at a time. Nothing missing, nothing wasted.</p></div>
+<div class="pain"><div class="label">The usual way</div><h3>Learnt on Monday, gone by Friday</h3><p>Daily review brings each word back after 1, 3, 7, 14, 30 and 60 days, just before it would be forgotten, so it sticks until the exam.</p></div>
+</div>
+<div class="table-box">
+<table>
+<thead><tr><th scope="col">What students need</th><th scope="col" class="them">Typical flashcard app</th><th scope="col" class="us">Gradus Latin</th></tr></thead>
+<tbody>
+<tr><td>Words from your exact course list</td><td>Sometimes</td><td class="us">Yes</td></tr>
+<tr><td>Answers checked, not self-marked</td><td>Rarely</td><td class="us">Every answer</td></tr>
+<tr><td>Typed both ways: Latin → English and English → Latin</td><td>No</td><td class="us">Yes</td></tr>
+<tr><td>Every principal part of every verb</td><td>No</td><td class="us">Platinum medal</td></tr>
+<tr><td>Review timed to beat forgetting</td><td>Sometimes</td><td class="us">Built in</td></tr>
+<tr><td>A day-by-day plan up to the exam date</td><td>No</td><td class="us">Exam plan</td></tr>
+<tr><td>Price</td><td>Often a subscription</td><td class="us">One payment</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="how" class="wrap how">
+<div>
+<div class="eyebrow">How it works · gradus means "a step"</div>
+<h2>Four steps from "seen it" to "know it cold".</h2>
+<p class="lead">Each word earns a medal at every step. A whole set climbs together, so students always know exactly where they are and what to do next.</p>
+<p class="lead" style="margin-top:14px">New words start in Flashcards, then go straight into the test. Medals are never taken away.</p>
+</div>
+<div class="ladder">
+<div class="rung r4"><span class="dot plat"></span><span><b>Platinum</b><span>Every principal part of the verb, at gold</span></span></div>
+<div class="rung r3"><span class="dot goldm"></span><span><b>Gold</b><span>Type the Latin from the English</span></span></div>
+<div class="rung r2"><span class="dot silver"></span><span><b>Silver</b><span>Type the English from the Latin</span></span></div>
+<div class="rung"><span class="dot bronze"></span><span><b>Bronze</b><span>Recognise it: multiple choice, both ways</span></span></div>
+</div>
+</section>
+
+<section class="white">
+<div class="wrap features">
+<h2 class="center">Everything a Latin student needs to revise vocabulary</h2>
+<div class="grid4">
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M4 5h11a3 3 0 013 3v11H7a3 3 0 01-3-3z"></path><path d="M8 9h6M8 13h6"></path></svg><h3>Your course, your list</h3><p>Choose your course and Gradus serves its words in teaching order, 20 at a time.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg><h3>Exam plan</h3><p>Enter your exam date. Gradus spreads the list across the weeks, with revision weeks to take every word to gold.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M21 12a9 9 0 11-3-6.7L21 8"></path><path d="M21 3v5h-5"></path></svg><h3>Daily review</h3><p>A few minutes a day brings back the words you are about to forget, with a reminder if you'd like one.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M4 19h16M6 15l4-4 3 3 5-6"></path></svg><h3>Principal parts</h3><p>Every verb's principal parts are tested one by one, the part students most often skip.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-5-5"></path></svg><h3>Derivative detective</h3><p>See the Latin hiding in English words. A memorable way in, and great for curious minds.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M4 21V10l8-6 8 6v11"></path><path d="M9 21v-6h6v6"></path></svg><h3>Build your temple</h3><p>Bronze words lay the steps, silver raise the columns, gold builds the roof. Plus 20 badges to earn.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"></path></svg><h3>Games that are revision</h3><p>Match, Defend the wall and time trials make practice fun, without letting anyone skip the real test.</p></div>
+<div class="feat"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1C3557" stroke-width="1.8" aria-hidden="true"><path d="M12 9v4M12 17h.01"></path><circle cx="12" cy="12" r="9"></circle></svg><h3>Tricky words list</h3><p>The words a student keeps getting wrong are gathered in one place for extra practice.</p></div>
+</div>
+</div>
+</section>
+
+<section id="courses" class="wrap courses">
+<div>
+<div class="eyebrow">Courses</div>
+<h2>From first lesson to final exam</h2>
+<p class="lead">One app covers every stage. Progress carries over as a student moves up, so words learnt for Common Entrance already count at GCSE.</p>
+</div>
+<div class="course-grid">
+<div class="course"><b>Latin Top 150</b><span>The most common words, with principal parts. Free.</span></div>
+<div class="course"><b>Beginners and Entry Level</b><span>First steps in Latin</span></div>
+<div class="course"><b>Common Entrance</b><span>For students sitting Common Entrance</span></div>
+<div class="course"><b>GCSE Latin</b><span>The GCSE vocabulary lists</span></div>
+<div class="course"><b>A Level</b><span>The A Level vocabulary list</span></div>
+<div class="course"><b>Leaving Certificate</b><span>For students in Ireland</span></div>
+<div class="course"><b>AP Latin</b><span>For students in the US</span></div>
+<div class="course"><b>US high school</b><span>For US high school Latin courses</span></div>
+</div>
+</section>
+
+<section class="sand">
+<div class="wrap teachers">
+<div>
+<div class="eyebrow">Made by Latin teachers</div>
+<h2>Built the way vocabulary is taught in the classroom</h2>
+<p class="lead">Gradus Latin is made by Latin teachers. It follows the steps we use in lessons: meet a word, recognise it, explain it, then produce it from memory, and keep coming back to it until the exam.</p>
+</div>
+<div class="entry">
+<div class="hw">gradus, gradūs, m.</div>
+<div class="def">a step, a stage, a degree</div>
+<hr>
+<p>For centuries a <em>Gradus ad Parnassum</em>, "a step up to Parnassus", was the Latin student's companion. We have borrowed the name.</p>
+</div>
+</div>
+</section>
+
+<section id="parents" class="wrap parents">
+<div class="eyebrow center">For parents</div>
+<h2 class="center">Safe, simple and paid for once</h2>
+<div class="grid4">
+<div class="card"><h3>No account, no data</h3><p>No sign-up and no email. Progress stays on your child's device, and the app collects no data.</p></div>
+<div class="card"><h3>No subscription</h3><p>Try it free. If it helps, one payment unlocks every list, for good.</p></div>
+<div class="card"><h3>One purchase for the family</h3><p>On iPhone and iPad, Full Access works with Family Sharing, so brothers and sisters can use it too.</p></div>
+<div class="card"><h3>Real exam preparation</h3><p>Screen time spent on the exact words the exam will test, with medals that show real progress.</p></div>
+</div>
+</section>
+
+<section id="get" class="navy">
+<div class="wrap pricing">
+<h2 class="center">Start free today</h2>
+<div class="plans">
+<div class="plan free">
+<div class="name">Free</div>
+<div class="price"><b>£0</b></div>
+<ul><li>The Latin Top 150, with principal parts</li><li>Every feature: medals, review, games, temple</li></ul>
+</div>
+<div class="plan full">
+<div class="name">Full Access</div>
+<div class="price"><b>£6.99</b><span>one payment</span></div>
+<ul><li>Every course list, now and as new ones are added</li><li>No subscription, works with Family Sharing</li></ul>
+</div>
+</div>
+<div class="cta">
+<a class="store light" href="https://apps.apple.com/app/id6837931846">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"></path></svg>
+<span><small>Download on the</small><b>App Store</b></span></a>
+<span class="soon">Google Play: coming soon</span>
+</div>
+<p class="note center">UK price shown. Prices in other countries are set by the App Store.</p>
+</div>
+</section>
+
+<section id="schools" class="wrap schools">
+<div>
+<div class="eyebrow">For schools</div>
+<h2>Teach Latin? Get in touch.</h2>
+<p class="lead">We are looking for a small number of schools to try class codes and progress tracking free for one term, and to help shape what comes next.</p>
+<div class="ticks">
+<span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Students join with a class code, no email needed</span>
+<span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>See each student's medals, set by set</span>
+<span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>No marking: the app checks every answer</span>
+<span class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6D2B" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Free teacher access on request</span>
+</div>
+</div>
+<div class="contact">
+<h3>Email us about your school</h3>
+<p class="lead" style="margin-top:10px;font-size:15px">It helps if you include:</p>
+<ul><li>Your name and role</li><li>Your school</li><li>Roughly how many students study Latin</li><li>Which courses you teach</li></ul>
+<a class="btn btn-navy" href="mailto:gradustheapp@gmail.com?subject=Gradus%20Latin%20for%20schools&amp;body=Name%20and%20role%3A%0ASchool%3A%0ANumber%20of%20Latin%20students%3A%0ACourses%20taught%3A%0A">Email us</a>
+<p class="addr">gradustheapp@gmail.com</p>
+</div>
+</section>
+
+<section class="white">
+<div class="faq">
+<h2>Questions</h2>
+<div class="faq-list">
+<details><summary>Which courses does it cover?</summary><p>Beginners and Entry Level, Common Entrance, GCSE, A Level, the Leaving Certificate, AP Latin and US high school courses, plus the free Latin Top 150.</p></details>
+<details><summary>Is it a subscription?</summary><p>No. The app is free to download, and Full Access is a single payment.</p></details>
+<details><summary>Does my child need an account?</summary><p>No. There is no sign-up, and progress is saved on the device.</p></details>
+<details><summary>Is it on Android?</summary><p>It is coming soon to Google Play.</p></details>
+<details><summary>Can my school use it?</summary><p>Yes. Email us at <a href="mailto:gradustheapp@gmail.com">gradustheapp@gmail.com</a> about free teacher access and our school pilot.</p></details>
+<details><summary>I need help with the app</summary><p>See our <a href="support.html">help and support page</a>.</p></details>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="fbrand">Gradus <em>Latin</em></span>
+<nav aria-label="Footer">
+<a href="support.html">Help and support</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="#schools">For schools</a>
+</nav>
+<span>© 2026 Gradus Learning</span>
+</div>
+</footer>
+
+</body>
+</html>
